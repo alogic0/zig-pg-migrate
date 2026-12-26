@@ -1,0 +1,15 @@
+.{
+    .name = .zig_pg_migrate,
+    .version = "0.1.0",
+    .fingerprint = 0x8564dc9a5d04767c,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        ".zigversion",
+        "src",
+        "README.md",
+        "LICENSE",
+    },
+}
